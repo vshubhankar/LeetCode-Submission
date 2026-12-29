@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0001-two-sum) |
+| [0229-majority-element-ii](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0229-majority-element-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -55,4 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0053-maximum-subarray) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/vshubhankar/LeetCode-Submission/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
